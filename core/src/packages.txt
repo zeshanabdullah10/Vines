@@ -1,0 +1,196 @@
+# Where a LabVIEW path comes from. One rule per line:
+#
+#   path prefix | name | source | package id
+#
+# source: labview (ships with LabVIEW), ni (NI driver or toolkit), vipm (VI Package
+# Manager), other. A trailing /* takes the next folder name and puts it where the name
+# has a *. The longest matching prefix wins. The id is only filled in where it is known.
+
+# --- Ships with LabVIEW -----------------------------------------------------------
+<vilib>/ActorFramework | Actor Framework | labview
+<vilib>/AdvancedString | LabVIEW | labview
+<vilib>/Analysis | LabVIEW Analysis Library | labview
+<vilib>/AppBuilder | LabVIEW Application Builder | labview
+<vilib>/Array | LabVIEW | labview
+<vilib>/Bit Manipulation | LabVIEW | labview
+<vilib>/BlockNodeSupport | LabVIEW | labview
+<vilib>/ChannelSupport | LabVIEW Channel Wires | labview
+<vilib>/CommandQueue | LabVIEW | labview
+<vilib>/Comparison | LabVIEW | labview
+<vilib>/dex | LabVIEW | labview
+<vilib>/diagdecor.llb | LabVIEW | labview
+<vilib>/dlg_ctls.llb | LabVIEW | labview
+<vilib>/DotNET | LabVIEW | labview
+<vilib>/errclust.llb | LabVIEW | labview
+<vilib>/ErrorRing | LabVIEW | labview
+<vilib>/event_ctls.llb | LabVIEW | labview
+<vilib>/ExportToExcel | LabVIEW | labview
+<vilib>/express | LabVIEW Express VIs | labview
+<vilib>/FTP | LabVIEW | labview
+<vilib>/functionblocks | LabVIEW | labview
+<vilib>/fxp | LabVIEW | labview
+<vilib>/gmath | LabVIEW Analysis Library | labview
+<vilib>/HighSpeedFileIO | LabVIEW | labview
+<vilib>/httpClient | LabVIEW HTTP Client | labview
+<vilib>/inst_ctl.llb | LabVIEW | labview
+<vilib>/InstallerBuilder | LabVIEW Application Builder | labview
+<vilib>/Instr | LabVIEW Instrument I/O | labview
+<vilib>/LabVIEW Icon API | LabVIEW | labview
+<vilib>/Math Plots | LabVIEW | labview
+<vilib>/measure | LabVIEW Analysis Library | labview
+<vilib>/MemoryControl | LabVIEW | labview
+<vilib>/Native 3D Graph | LabVIEW | labview
+<vilib>/net | LabVIEW | labview
+<vilib>/numeric | LabVIEW | labview
+<vilib>/NXG_controls | LabVIEW | labview
+<vilib>/Palette API | LabVIEW | labview
+<vilib>/picture | LabVIEW | labview
+<vilib>/Platform | LabVIEW | labview
+<vilib>/printing | LabVIEW | labview
+<vilib>/ProgressBar | LabVIEW | labview
+<vilib>/PropPageSupport | LabVIEW | labview
+<vilib>/ptbypt | LabVIEW Analysis Library | labview
+<vilib>/Python | LabVIEW | labview
+<vilib>/real-time | LabVIEW Real-Time | labview
+<vilib>/regexp | LabVIEW | labview
+<vilib>/registration map | LabVIEW | labview
+<vilib>/registry | LabVIEW | labview
+<vilib>/security | LabVIEW | labview
+<vilib>/set and map palettes | LabVIEW | labview
+<vilib>/set operations | LabVIEW | labview
+<vilib>/silver_ctls | LabVIEW | labview
+<vilib>/Simulation | LabVIEW Control Design and Simulation | labview
+<vilib>/smtpClient | LabVIEW | labview
+<vilib>/sound | LabVIEW | labview
+<vilib>/sound2 | LabVIEW | labview
+<vilib>/SourceControl | LabVIEW | labview
+<vilib>/SourceOnly | LabVIEW | labview
+<vilib>/string | LabVIEW | labview
+<vilib>/TargetSupport | LabVIEW | labview
+<vilib>/tree | LabVIEW | labview
+<vilib>/UDC | LabVIEW | labview
+<vilib>/UserTags | LabVIEW | labview
+<vilib>/Utility | LabVIEW | labview
+<vilib>/variable | LabVIEW | labview
+<vilib>/VIServer | LabVIEW | labview
+<vilib>/Waveform | LabVIEW | labview
+<vilib>/WebDAVClient | LabVIEW | labview
+<vilib>/WebServerConfig | LabVIEW | labview
+<vilib>/wsapi | LabVIEW Web Services | labview
+<vilib>/xml | LabVIEW | labview
+<vilib>/XNodeSupport | LabVIEW | labview
+<vilib>/XSFPSupport | LabVIEW | labview
+<vilib>/zip | LabVIEW | labview
+<vilib>/_oldvers | LabVIEW | labview
+<vilib>/_probes | LabVIEW | labview
+<vilib>/_script | LabVIEW | labview
+<vilib>/_xctls | LabVIEW | labview
+<vilib>/addons/analyzer | LabVIEW VI Analyzer Toolkit | ni
+<vilib>/addons/control | LabVIEW PID and Fuzzy Logic Toolkit | ni
+<vilib>/addons/Fuzzy Logic | LabVIEW PID and Fuzzy Logic Toolkit | ni
+<resource> | LabVIEW | labview
+<extravilib>/ChannelInstances | LabVIEW Channel Wires | labview
+<helpdir> | LabVIEW Help | labview
+<instrlib>/_Template - * | LabVIEW Instrument Driver Templates | labview
+
+# --- NI drivers and toolkits ------------------------------------------------------
+<vilib>/addons/TestStand | NI TestStand | ni
+<vilib>/DAQmx | NI-DAQmx | ni
+<vilib>/DAQ | Traditional NI-DAQ (Legacy) | ni
+<vilib>/NIScanEngine | NI Scan Engine | ni
+<vilib>/NI/Modbus Library | NI Modbus Library | ni
+<vilib>/xnet | NI-XNET | ni
+<vilib>/nisyscfg | NI System Configuration | ni
+<vilib>/vision | NI Vision Development Module | ni
+<vilib>/rio | NI-RIO | ni
+<vilib>/FPGA | LabVIEW FPGA Module | ni
+<vilib>/addons/database | LabVIEW Database Connectivity Toolkit | ni
+<vilib>/addons/_office | LabVIEW Report Generation Toolkit | ni
+<vilib>/ECUMC | NI ECU Measurement and Calibration Toolkit | ni
+<vilib>/addons/unittest | LabVIEW Unit Test Framework | ni
+<instrlib>/niDCPower | NI-DCPower | ni
+<instrlib>/niDMM | NI-DMM | ni
+<instrlib>/niFgen | NI-FGEN | ni
+<instrlib>/niScope | NI-SCOPE | ni
+<instrlib>/niSwitch | NI-SWITCH | ni
+<instrlib>/niHSDIO | NI-HSDIO | ni
+<instrlib>/niDigital | NI-Digital Pattern Driver | ni
+<instrlib>/niRFSA | NI-RFSA | ni
+<instrlib>/niRFSG | NI-RFSG | ni
+
+# --- VI Package Manager -----------------------------------------------------------
+<userlib>/_OpenG.lib/* | OpenG * | vipm | oglib_*
+<vilib>/Delacor/Delacor QMH | DQMH Framework | vipm | delacor_lib_qmh
+<vilib>/Delacor | Delacor add-ons | vipm
+<vilib>/DQMH Consortium | DQMH Framework | vipm | delacor_lib_qmh
+<vilib>/addons/DQMH Consortium | DQMH Framework | vipm | delacor_lib_qmh
+<vilib>/addons/_JKI Toolkits/State Machine | JKI State Machine | vipm | jki_lib_state_machine
+<vilib>/addons/_JKI Toolkits/* | JKI * | vipm
+<vilib>/addons/_JKI.lib/* | JKI * | vipm
+<vilib>/JKI/* | * | vipm
+<vilib>/addons/JSON API | LAVA JSON API | vipm | lava_lib_json_api
+<vilib>/LAVA/UI Tools | LAVA UI Tools | vipm | lava_lib_ui_tools
+<vilib>/LAVA/* | LAVA * | vipm
+<vilib>/addons/LAVA | LAVA add-ons | vipm
+<vilib>/addons/WireFlow | WireFlow add-ons | vipm
+<vilib>/JSONtext Toolkit | JSONtext | vipm
+<vilib>/National Instruments/Simple DVR Timer API | Simple DVR Timer API | vipm | ni_lib_simple_dvr_timer_api
+<vilib>/NI/Advanced HTTP Client | Advanced HTTP Client | vipm | ni_lib_advanced_http_client_api
+<userlib>/_MGI | MGI Library | vipm
+<userlib>/_LAVAcr | LAVA add-ons | vipm
+
+# --- Name endings that packages add to their VIs ----------------------------------
+~__ogtk | OpenG | vipm
+~__lava_lib_ui_tools | LAVA UI Tools | vipm | lava_lib_ui_tools
+
+# --- DLLs -------------------------------------------------------------------------
+=nicaiu.dll | NI-DAQmx | ni
+=nilvaiu.dll | NI-DAQmx | ni
+=visa32.dll | NI-VISA | ni
+=visa64.dll | NI-VISA | ni
+=nivisa64.dll | NI-VISA | ni
+=nixnet.dll | NI-XNET | ni
+=gpib-32.dll | NI-488.2 | ni
+=ni4882.dll | NI-488.2 | ni
+=niscope_32.dll | NI-SCOPE | ni
+=niscope_64.dll | NI-SCOPE | ni
+=nidmm_32.dll | NI-DMM | ni
+=nidmm_64.dll | NI-DMM | ni
+=nidcpower_32.dll | NI-DCPower | ni
+=nidcpower_64.dll | NI-DCPower | ni
+=nifgen_32.dll | NI-FGEN | ni
+=nifgen_64.dll | NI-FGEN | ni
+=niswitch_32.dll | NI-SWITCH | ni
+=niswitch_64.dll | NI-SWITCH | ni
+=NiFpgaLv.dll | NI-RIO (LabVIEW FPGA) | ni
+=NiSpyLog.dll | NI I/O Trace | ni
+=lksock.dll | LabVIEW | labview
+=lkstime.dll | LabVIEW | labview
+=nivision.dll | NI Vision Development Module | ni
+=nivissvc.dll | NI Vision Development Module | ni
+=nisyscfg.dll | NI System Configuration | ni
+=msvcr90.dll | Visual C++ 2008 Redistributable | other
+=msvcp90.dll | Visual C++ 2008 Redistributable | other
+=msvcr100.dll | Visual C++ 2010 Redistributable | other
+=msvcp100.dll | Visual C++ 2010 Redistributable | other
+=msvcr110.dll | Visual C++ 2012 Redistributable | other
+=msvcp110.dll | Visual C++ 2012 Redistributable | other
+=msvcr120.dll | Visual C++ 2013 Redistributable | other
+=msvcp120.dll | Visual C++ 2013 Redistributable | other
+=msvcp140.dll | Visual C++ 2015-2022 Redistributable | other
+=vcruntime140.dll | Visual C++ 2015-2022 Redistributable | other
+=vcruntime140_1.dll | Visual C++ 2015-2022 Redistributable | other
+=msvcr90d.dll | Visual C++ debug runtime (rebuild the DLL in Release) | other
+=msvcr120d.dll | Visual C++ debug runtime (rebuild the DLL in Release) | other
+=ucrtbased.dll | Visual C++ debug runtime (rebuild the DLL in Release) | other
+=vcruntime140d.dll | Visual C++ debug runtime (rebuild the DLL in Release) | other
+=msvcp140d.dll | Visual C++ debug runtime (rebuild the DLL in Release) | other
+
+# --- TestStand -------------------------------------------------------------------
+<teststand> | NI TestStand | ni
+
+# --- ActiveX type libraries -------------------------------------------------------
+@{00020813-0000-0000-c000-000000000046} | Microsoft Excel | other
+@{00020905-0000-0000-c000-000000000046} | Microsoft Word | other
+@{91493440-5a91-11cf-8700-00aa0060263b} | Microsoft PowerPoint | other
+@{2df8d04c-5bfa-101b-bde5-00aa0044de52} | Microsoft Office | other

@@ -1,0 +1,19 @@
+[package]
+name = "vines"
+description = "Dependency inspector for LabVIEW. The Windows app."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+# Prints how long each frame takes.
+bench = []
+
+[dependencies]
+vines-core = { path = "../core", features = ["parallel"] }
+eframe = { version = "0.33", default-features = false, features = ["glow"] }
+rayon = "1"
+rfd = { version = "0.15", default-features = false, features = ["xdg-portal", "async-std"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+eframe = { version = "0.33", default-features = false, features = ["glow", "x11"] }
